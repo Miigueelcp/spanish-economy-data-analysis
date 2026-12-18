@@ -1,0 +1,9 @@
+pandas
+scipy
+numpy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+SQLAlchemy
+python-dotenv
