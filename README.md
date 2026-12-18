@@ -1,4 +1,4 @@
-# Análisis Económico y Ciencia de Datos en España
+# 📊 Análisis Económico y Ciencia de Datos en España
 
 Análisis económico y ciencia de datos con fuentes del INE (IPC, EPF y ECV). Incluye integración y tratamiento de datos, análisis exploratorio, visualización y modelos de aprendizaje automático para estudiar los precios, el gasto y la renta de los hogares españoles.
 
@@ -236,7 +236,6 @@ El proyecto está planteado como un análisis en evolución, con posibilidades d
 
 ## 👨‍💻 Autor
 
-**Miguel Ángel Cumplido Pavón**
----
-
-**Nota:** Proyecto personal con fines académicos y de análisis. Los resultados y predicciones son de elaboración propia a partir de los datos publicados por el INE.
+ **Miguel Ángel Cumplido Pavón** 
+ 
+ [LinkedIn](https://www.linkedin.com/in/miguelángelcumplidopavón)
