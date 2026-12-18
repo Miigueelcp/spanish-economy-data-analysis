@@ -15,4 +15,4 @@ DATA_DIR = PROJECT_ROOT / 'data'
 FIGURES_DIR = PROJECT_ROOT / 'figures'
 
 # Autor del proyecto
-AUTHOR_NAME = 'Miguel Ángel Cumplido Pavón'
+AUTHOR_NAME = ''
