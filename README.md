@@ -22,7 +22,7 @@ El proyecto combina herramientas de análisis estadístico, programación, bases
 - Aplicar técnicas de aprendizaje automático para modelizar y predecir la evolución del IPC.
 - Interpretar los resultados mediante visualizaciones y herramientas de análisis estadístico.
 
-## 📊 Fuentes de datos
+## 🏛️ Fuentes de datos
 
 El análisis se basa en tres operaciones estadísticas del Instituto Nacional de Estadística:
 
