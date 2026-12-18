@@ -149,7 +149,7 @@ spanish-economy-data-analysis/
 │   └── config.py               # Configuración general
 │ 
 ├── main.py                     # Ejecución principal
-├── env.
+├── .env
 ├── .gitignore
 ├── requirements.txt
 └── README.md
