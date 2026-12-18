@@ -96,12 +96,14 @@ Incluye:
 |---|---|
 | **Python** | Lenguaje principal del proyecto. |
 | **Pandas y NumPy** | Manipulación, limpieza y transformación de datos. |
+| **SciPy** | Funciones estadísticas y herramientas de análisis científico. |
 | **Matplotlib y Seaborn** | Visualización y representación gráfica. |
-| **Scikit-learn** | Preparación de datos y modelización. |
+| **Scikit-learn** | Preparación de datos, evaluación y modelización. |
 | **XGBoost** | Desarrollo de modelos de aprendizaje automático. |
 | **MySQL** | Almacenamiento y consulta de datos. |
 | **SQLAlchemy** | Conexión e integración entre Python y MySQL. |
-| **GitHub** | Control de versiones y documentación del proyecto. |
+| **python-dotenv** | Gestión de variables de entorno y credenciales de conexión. |
+| **GitHub** | Alojamiento del repositorio y documentación del proyecto. |
 
 ## 📁 Estructura del proyecto
 
