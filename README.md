@@ -197,8 +197,6 @@ pip install -r requirements.txt
 
 Crear un archivo `.env` a partir de `.env.example` y completar las credenciales necesarias para establecer la conexión con MySQL.
 
-No se deben publicar credenciales ni información sensible en el repositorio.
-
 ### 5. Preparar los datos
 
 Descargar los conjuntos de datos necesarios desde el INE y colocarlos en el directorio `data/`, siguiendo los nombres y formatos esperados por los procesos de carga.
