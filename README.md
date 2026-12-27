@@ -110,51 +110,51 @@ Incluye:
 ```text
 spanish-economy-data-analysis/
 │
-├── data/                       # Datos originales
+├── data/                              # Datos originales del INE
 │
 ├── outputs/
-│   ├── figures/                # Gráficos generados
-│   └── predictions/            # Resultados de predicciones
+│   ├── figures/                       # Gráficos generados
+│   └── predictions/                   # Resultados de predicciones
 │
 ├── sql/
-│   ├── base_ipc_epf.sql        # Integración IPC y EPF
-│   └── base_ipc_ecv.sql        # Integración IPC y ECV
+│   ├── base_ipc_epf.sql                # Integración de IPC y EPF
+│   └── base_ipc_ecv.sql                # Integración de IPC y ECV
 │
 ├── src/
 │   ├── data/
-│   │   ├── load_data.py        # Carga de datos
-│   │   ├── cleaning.py         # Limpieza y transformación
-│   │   ├── mysql.py            # Operaciones con MySQL
-│   │   ├── mysql_connection.py # Conexión a MySQL
-│   │   └── extract_mysql.py    # Extracción desde MySQL
+│   │   ├── load_data.py                # Carga de datos
+│   │   ├── cleaning.py                 # Limpieza y transformación
+│   │   ├── mysql.py                    # Operaciones con MySQL
+│   │   ├── mysql_connection.py         # Configuración de conexión a MySQL
+│   │   └── extract_mysql.py             # Extracción de datos desde MySQL
 │   │
 │   ├── analysis/
-│   │   ├── data_overview.py    # Exploración general
-│   │   ├── eda_ipc.py          # Análisis del IPC
-│   │   ├── eda_epf.py          # Análisis de la EPF
-│   │   ├── eda_ecv.py          # Análisis de la ECV
-│   │   ├── eda_ipc_epf.py      # Análisis conjunto IPC y EPF
-│   │   └── eda_ipc_ecv.py      # Análisis conjunto IPC y ECV
+│   │   ├── data_overview.py             # Exploración general de los datos
+│   │   ├── eda_ipc.py                   # Análisis exploratorio del IPC
+│   │   ├── eda_epf.py                   # Análisis exploratorio de la EPF
+│   │   ├── eda_ecv.py                   # Análisis exploratorio de la ECV
+│   │   ├── eda_ipc_epf.py               # Análisis conjunto de IPC y EPF
+│   │   └── eda_ipc_ecv.py               # Análisis conjunto de IPC y ECV
 │   │
 │   ├── modeling/
-│   │   └── ml_ipc.py           # Modelización y predicción del IPC
+│   │   └── ml_ipc.py                    # Modelización y predicción del IPC
 │   │
 │   ├── visualization/
-│   │   ├── labels.py           # Etiquetas y formatos gráficos
-│   │   ├── plots_ipc.py        # Visualizaciones del IPC
-│   │   ├── plots_epf.py        # Visualizaciones de la EPF
-│   │   ├── plots_ecv.py        # Visualizaciones de la ECV
-│   │   ├── plots_ipc_epf.py    # Visualizaciones IPC y EPF
-│   │   ├── plots_ipc_ecv.py    # Visualizaciones IPC y ECV
-│   │   └── plots_ml_ipc.py     # Visualizaciones de los modelos
+│   │   ├── labels.py                    # Etiquetas y formatos gráficos
+│   │   ├── plots_ipc.py                 # Visualizaciones del IPC
+│   │   ├── plots_epf.py                 # Visualizaciones de la EPF
+│   │   ├── plots_ecv.py                 # Visualizaciones de la ECV
+│   │   ├── plots_ipc_epf.py             # Visualizaciones conjuntas de IPC y EPF
+│   │   ├── plots_ipc_ecv.py             # Visualizaciones conjuntas de IPC y ECV
+│   │   └── plots_ml_ipc.py              # Visualizaciones de los modelos
 │   │
-│   └── config.py               # Configuración general
-│ 
-├── main.py                     # Ejecución principal
-├── .env
-├── .gitignore
-├── requirements.txt
-└── README.md
+│   └── config.py                       # Configuración general del proyecto
+│
+├── main.py                             # Punto de entrada del proyecto
+├── .env.example                        # Plantilla de variables de entorno
+├── .gitignore                          # Archivos excluidos del repositorio
+├── requirements.txt                    # Dependencias del proyecto
+└── README.md                           # Documentación del proyecto
 ```
 
 ## 🚀 Instalación y ejecución
