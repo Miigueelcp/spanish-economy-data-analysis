@@ -149,10 +149,14 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
-# Environments
+# Environment variables
 .env
+.env.*
+!.env.example
 .envrc
-.venv
+
+# Virtual environments
+.venv/
 env/
 venv/
 ENV/
